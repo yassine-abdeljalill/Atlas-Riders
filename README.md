@@ -23,6 +23,7 @@ The initial fleet is planned to include motorcycles from brands such as:
 - Yamaha
 - Honda
 - Kawasaki
+- more to come
 
 The platform is designed with future expansion in mind, allowing the business to add more motorcycles, services, and features as it grows.
 
